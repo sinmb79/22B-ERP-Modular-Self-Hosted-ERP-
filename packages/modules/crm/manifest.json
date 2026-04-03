@@ -1,0 +1,13 @@
+{
+  "id": "crm",
+  "name": "CRM",
+  "version": "1.0.0",
+  "description": "Pipeline tracking, contacts, and follow-up visibility.",
+  "icon": "handshake",
+  "author": "22B Labs",
+  "dependencies": [],
+  "koreanFeatures": {},
+  "requiredPermissions": ["read:crm", "write:crm"],
+  "dbPrefix": "crm_"
+}
+

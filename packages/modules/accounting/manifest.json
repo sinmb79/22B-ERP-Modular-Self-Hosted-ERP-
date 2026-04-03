@@ -1,0 +1,17 @@
+{
+  "id": "accounting",
+  "name": "Accounting",
+  "version": "1.0.0",
+  "description": "Double-entry bookkeeping, invoicing, and VAT-ready reporting.",
+  "icon": "calculator",
+  "author": "22B Labs",
+  "dependencies": [],
+  "koreanFeatures": {
+    "taxInvoice": true,
+    "simpleBookkeeping": true,
+    "vatFiling": true
+  },
+  "requiredPermissions": ["read:transactions", "write:transactions"],
+  "dbPrefix": "acct_"
+}
+

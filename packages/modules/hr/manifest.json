@@ -1,0 +1,15 @@
+{
+  "id": "hr",
+  "name": "HR",
+  "version": "1.0.0",
+  "description": "Employee records, payroll hooks, and insurance-ready data.",
+  "icon": "users",
+  "author": "22B Labs",
+  "dependencies": [],
+  "koreanFeatures": {
+    "majorInsurances": true
+  },
+  "requiredPermissions": ["read:employees", "write:employees"],
+  "dbPrefix": "hr_"
+}
+

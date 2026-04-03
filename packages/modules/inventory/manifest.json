@@ -1,0 +1,15 @@
+{
+  "id": "inventory",
+  "name": "Inventory",
+  "version": "1.0.0",
+  "description": "Stock tracking, reorder visibility, and warehouse overview.",
+  "icon": "boxes",
+  "author": "22B Labs",
+  "dependencies": [],
+  "koreanFeatures": {
+    "barcodeReady": true
+  },
+  "requiredPermissions": ["read:inventory", "write:inventory"],
+  "dbPrefix": "inv_"
+}
+
